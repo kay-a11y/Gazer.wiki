@@ -214,7 +214,7 @@ elif (img.shape[1] != target_w) or (img.shape[0] != target_h):
 
 压缩效果示例 (115MB 压缩后为 5.28MB ):
 
-![压缩效果示例](/imgs/movie_compressed.jpg)
+![压缩效果示例](https://github.com/kay-a11y/Gazer/blob/main/imgs/movie_compressed.jpg)
 
 ### `compress_image_cv2` 函数详解
     
