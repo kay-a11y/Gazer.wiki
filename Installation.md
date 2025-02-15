@@ -14,7 +14,7 @@ Before installing Gazer, make sure you have the following software installed:
 1.  **Clone the repository:**
 
     ```bash
-    git clone https://github.com/YOUR_USER_NAME/Gazer.git
+    git clone https://github.com/kay-a11y/Gazer.git
     ```
 
 2.  **Navigate to the project directory:**
