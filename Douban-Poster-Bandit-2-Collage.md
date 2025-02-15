@@ -9,7 +9,7 @@
 
 ## 前瞻
 
-继上一篇“[解锁豆瓣高清海报(一) 深度爬虫与requests进阶之路](https://github.com/kay-a11y/Gazer/wiki/Douban-Poster-Bandit-2-Collage)”成功爬取豆瓣电影海报之后，本文将介绍如何使用 OpenCV 对这些海报进行智能拼接和压缩。我们将开发两个实用的 Python 脚本：`PixelWeaver.py` 和 `pixel_squeezer_cv2.py`，前者可以根据指定的行列数和目标尺寸，智能地裁剪、调整并拼接多张图片，实现**近似无损的拼接效果**；后者则可以将大型图片压缩到指定大小，同时尽可能地保持图片质量。这两个脚本也可以作为通用的图片拼接/压缩工具使用。
+继上一篇“[解锁豆瓣高清海报(一) 深度爬虫与requests进阶之路](https://github.com/kay-a11y/Gazer/wiki/Douban-Poster-Bandit-1)”成功爬取豆瓣电影海报之后，本文将介绍如何使用 OpenCV 对这些海报进行智能拼接和压缩。我们将开发两个实用的 Python 脚本：`PixelWeaver.py` 和 `pixel_squeezer_cv2.py`，前者可以根据指定的行列数和目标尺寸，智能地裁剪、调整并拼接多张图片，实现**近似无损的拼接效果**；后者则可以将大型图片压缩到指定大小，同时尽可能地保持图片质量。这两个脚本也可以作为通用的图片拼接/压缩工具使用。
 
 ## 使用方法
 
