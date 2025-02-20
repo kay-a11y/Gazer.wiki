@@ -10,6 +10,10 @@
 
 [get_item_info.py](https://github.com/kay-a11y/Gazer/blob/main/DoubanGaze/src/API/get_item_info.py)
 
+**相关脚本链接: 获取影视/书籍评分 & 评分人数(无须cookie) **
+[movie_rate_no_crumbs.py](https://github.com/kay-a11y/Gazer/blob/main/DoubanGaze/src/API/movie_rate_no_crumbs.py)
+[book_rate_no_crumbs.py](https://github.com/kay-a11y/Gazer/blob/main/DoubanGaze/src/API/book_rate_no_crumbs.py)
+
 ## **脚本运行方式以及使用方法**
 
 1. 在使用 `MovieWishlister.py` 脚本之前, 保证运行过一次 `TagAssassin.py` 中的 `get_all_tags(douban_user_url)` 函数来**更新写入的文件中的标签**, 保证此时是最新的, 以便可看 JSON 文件的标签来核对自己曾自定义的标签名. 因为标签过多可能无法一次性完整列出的 bug, 最好在这里已经运行过整个 `TagAssassin.py` 做过标签清理.
