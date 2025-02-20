@@ -10,8 +10,10 @@
 
 [get_item_info.py](https://github.com/kay-a11y/Gazer/blob/main/DoubanGaze/src/API/get_item_info.py)
 
-**相关脚本链接: 获取影视/书籍评分 & 评分人数(无须cookie) **
+**相关脚本链接: 获取影视/书籍评分 & 评分人数(无须cookie)**
+
 [movie_rate_no_crumbs.py](https://github.com/kay-a11y/Gazer/blob/main/DoubanGaze/src/API/movie_rate_no_crumbs.py)
+
 [book_rate_no_crumbs.py](https://github.com/kay-a11y/Gazer/blob/main/DoubanGaze/src/API/book_rate_no_crumbs.py)
 
 ## **脚本运行方式以及使用方法**
