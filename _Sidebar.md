@@ -4,6 +4,8 @@
     *   [Configuration](Configuration)
     *   [Basic Usage](Basic-Usage)
 *   [Tutorials](Tutorials)
+    *   [Bilibili](Bilibili)
+        *   [Bili Downloader](Bili-Downloader)
     *   [Douban](Douban)
         *   [Selenium - No Peeking](Douban-Selenium-No-Peeking)
         *   [Tags Assassin](Douban-Tags-Assassin)
