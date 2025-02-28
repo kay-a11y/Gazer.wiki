@@ -29,7 +29,7 @@
 
 登录状态下, 随机打开哔哩哔哩的一个视频, 打开 devtool, 播放一会视频, 让请求一一列出. 然后在 `Network` 面板的过滤器中, 输入 `m4s`, 过滤出与视频相关的请求. 点 `Size` 从大到小排列. 
 
-![bilibili_network](/imgs/bilibili_network.png)
+![bilibili_network](https://github.com/kay-a11y/Gazer/blob/main/imgs/bilibili_network.png)
 
 `m4s` 过滤可以同时过滤出音频和视频, Type 都是 `application/octet-stream`. 这证明了音频和视频数据都是以 m4s 格式存储的, 并且使用了相同的 MIME 类型. 
 
