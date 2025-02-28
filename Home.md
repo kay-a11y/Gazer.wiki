@@ -10,6 +10,7 @@ This is the home page of the Gazer Wiki. Here you can find detailed documentatio
 
 ## Tutorials
 
+*   [Bilibili](Bilibili)
 *   [Douban](Douban)
 *   [Eudic](Eudic)
 *   [Netease Cloud Music](Netease-Cloud-Music)
