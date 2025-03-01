@@ -239,7 +239,7 @@ https://xy124x225x28x109xy.mcdn.bilivideo.cn:8082/v1/resource/1482513899-1-10002
 #### FFmpeg 命令
 
 ```bash
-ffmpeg -i video_part.m4s -i audio.mp4 -c:v copy -c:a copy output.mp4
+ffmpeg -i E:\Gazer\BilibiliGaze\data\raw\video_part.m4s -i E:\Gazer\BilibiliGaze\data\raw\audio.m4s -c:v copy -c:a copy E:\Gazer\BilibiliGaze\data\processed\output.mp4
 ```
 **命令说明:**
 
