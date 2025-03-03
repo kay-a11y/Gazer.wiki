@@ -6,6 +6,7 @@
 *   [Tutorials](Tutorials)
     *   [Bilibili](Bilibili)
         *   [Bili Downloader](Bili-Downloader)
+        *   [Bili Danmu](Bili-Danmu)
     *   [Douban](Douban)
         *   [Selenium - No Peeking](Douban-Selenium-No-Peeking)
         *   [Tags Assassin](Douban-Tags-Assassin)
