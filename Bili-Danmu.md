@@ -123,7 +123,7 @@ url字符串, 然后我再`url.split('/')[6]`就能拿到它的 cid 为 11094859
 
 ~~无~~友情链接 👉🏻 [bilibili ASS 弹幕在线转换](https://tiansh.github.io/us-danmaku/bilibili/)
 
-下面是一些说明, 方面自定义 ASS 样式.
+下面是一些说明, 方便自定义 ASS 样式.
 
 ## **ASS 文件 style 说明**
 
