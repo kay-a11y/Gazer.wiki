@@ -45,7 +45,7 @@ BilibiliGaze
 
 **示例 (Python + `requests` + `BeautifulSoup`)：**
 
-    ```python
+```py
     import requests
     from bs4 import BeautifulSoup
     import re
