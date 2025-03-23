@@ -16,6 +16,7 @@ This is the home page of the Gazer Wiki. Here you can find detailed documentatio
 *   [Netease Cloud Music](Netease-Cloud-Music)
 *   [Steam](Steam)
 *   [Weibo](Weibo)
+*   [YouTube](YouTube)
 
 ## Contributing
 
