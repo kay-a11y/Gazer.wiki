@@ -27,3 +27,9 @@
 *  脚本顶部: 指定常量 `VIDEO_FOLDER`, 脚本默认为 `E:\Gazer\YouTube\data\video`, 作为保存 mp4 文件路径.
 *  主函数处: 指定 `video_url`, 要下载视频的 URL, 格式如`https://www.youtube.com/watch?v=dQw4w9WgXcQ`, 保证参数格式正确, 不要带秒数的参数等.
 *  主函数处: 指定视频的 mp4 文件名 `video_name`
+
+**首次运行**
+
+*   第一次运行此代码时，它会在你的终端或控制台中打开一个浏览器窗口，要求你登录你的 Google 账号并授权 `pytubefix` 访问你的 YouTube 数据。
+*   授权成功后，它会下载视频。
+*   由于启用了 `allow_oauth_cache=True`，以后运行此脚本时就不需要再次登录了（除非缓存过期或被清除）。
