@@ -26,6 +26,8 @@
         * [Weibo Debug](Weibo-Debug)
         * [Weibo API 1](Weibo-API-1)
         * [Weibo API 2](Weibo-API-2)
+    *   [YouTube](YouTube)
+        *   [YouTube Downloader](YouTube-Downloader)
 *   [Contributing](Contributing)
  *  [Contribution Guidelines](Contribution-Guidelines)
 *   [FAQ](FAQ)
